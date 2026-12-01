@@ -1,1 +1,377 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>TIRO | Sju nycklar för en framgångsrik värnplikt</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#1f2a18;
+color:white;
+line-height:1.6;
+}
+
+header{
+background:
+linear-gradient(
+rgba(0,0,0,.55),
+rgba(0,0,0,.55)
+),
+url("images/hero.png");
+background-size:cover;
+background-position:center;
+min-height:90vh;
+display:flex;
+align-items:center;
+}
+
+.hero{
+max-width:1400px;
+margin:auto;
+padding:60px;
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:40px;
+}
+
+.logo{
+font-size:7rem;
+font-weight:900;
+color:#111;
+letter-spacing:6px;
+text-shadow:1px 1px 0 rgba(255,255,255,.2);
+}
+
+.subtitle{
+font-size:2rem;
+font-weight:bold;
+margin-top:15px;
+}
+
+.partner{
+margin-top:15px;
+font-size:1.2rem;
+}
+
+.partner span{
+color:#ffd100;
+font-weight:bold;
+}
+
+.intro{
+margin-top:35px;
+max-width:700px;
+font-size:1.1rem;
+}
+
+.intro h2{
+color:#ffd100;
+margin-bottom:15px;
+}
+
+.intro p{
+margin-bottom:15px;
+}
+
+.highlight{
+color:#ffd100;
+font-weight:bold;
+}
+
+.offer{
+background:rgba(0,0,0,.65);
+border:3px solid #ffd100;
+padding:30px;
+border-radius:12px;
+}
+
+.offer h3{
+color:#ffd100;
+font-size:2rem;
+margin-bottom:15px;
+}
+
+.offer p{
+margin-bottom:20px;
+}
+
+.button{
+display:block;
+background:#ffd100;
+color:black;
+text-decoration:none;
+text-align:center;
+padding:18px;
+font-weight:bold;
+border-radius:8px;
+}
+
+.button:hover{
+background:white;
+}
+
+.section-title{
+background:#203017;
+text-align:center;
+padding:30px;
+color:#ffd100;
+font-size:2.8rem;
+font-weight:900;
+}
+
+.cards{
+padding:30px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+background:#203017;
+}
+
+.card{
+background:#2e3b24;
+border:1px solid #55694a;
+border-radius:10px;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.card h3{
+background:#182012;
+padding:15px;
+color:#ffd100;
+}
+
+.card p{
+padding:15px;
+}
+
+.banner{
+display:block;
+margin:40px;
+padding:50px 20px;
+text-align:center;
+text-decoration:none;
+background:linear-gradient(
+90deg,
+#204219,
+#2f6320
+);
+border:3px solid #ffd100;
+border-radius:15px;
+}
+
+.banner h2{
+font-size:3rem;
+color:#ffd100;
+margin-bottom:10px;
+}
+
+.banner p{
+color:white;
+font-size:1.2rem;
+}
+
+footer{
+background:#111;
+padding:40px;
+text-align:center;
+color:#ccc;
+}
+
+@media(max-width:900px){
+
+.hero{
+grid-template-columns:1fr;
+padding:30px;
+}
+
+.logo{
+font-size:4rem;
+}
+
+.subtitle{
+font-size:1.3rem;
+}
+
+.section-title{
+font-size:2rem;
+}
+
+.banner h2{
+font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<div>
+
+<div class="logo">
+TIRO
+</div>
+
+<div class="subtitle">
+SJU NYCKLAR FÖR EN FRAMGÅNGSRIK VÄRNPLIKT
+</div>
+
+<div class="partner">
+I samarbete med <span>Nordic Wellness</span>
+</div>
+
+<div class="intro">
+
+<h2>
+Förbered dig. Utvecklas. Gör skillnad.
+</h2>
+
+<p>
+Värnplikten ställer höga krav fysiskt,
+mentalt och socialt. Med rätt förberedelser
+får du en starkare start, bättre förutsättningar
+och en mer givande upplevelse.
+</p>
+
+<p>
+TIRO är ett stöd på vägen. Tillsammans
+med Nordic Wellness får du tillgång till
+kunskap, träning och träningsmiljöer som hjälper
+dig att bygga en starkare, mer uthållig och
+motiverad version av dig själv.
+</p>
+
+<p class="highlight">
+SAMMA UPPDRAG. STARKARE TILLSAMMANS.
+</p>
+
+</div>
+
+</div>
+
+<div class="offer">
+
+<h3>
+Träna med Nordic Wellness inför värnplikten
+</h3>
+
+<p>
+Som deltagare i TIRO erbjuds du möjlighet att
+förbereda dig inför din kommande värnplikt hos
+Nordic Wellness.
+</p>
+
+<a class="button"
+href="pdf/NW-GIH.pdf"
+target="_blank">
+
+TA DEL AV DITT ERBJUDANDE
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<section>
+
+<h2 class="section-title">
+SJU NYCKLAR FÖR EN FRAMGÅNGSRIK VÄRNPLIKT
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="images/marsch.png" alt="Marschträning">
+<h3>1. Marschträning</h3>
+<p>Vänj kroppen vid belastning och långa förflyttningar med utrustning.</p>
+</div>
+
+<div class="card">
+<img src="images/kost.png" alt="Kost">
+<h3>2. Mat är bränsle för framgång</h3>
+<p>God kost skapar energi, återhämtning och utveckling.</p>
+</div>
+
+<div class="card">
+<img src="images/stabilitet.png" alt="Stabilitet">
+<h3>3. Stabilitet före styrka</h3>
+<p>En stark bål ger bättre hållning och minskar risken för skador.</p>
+</div>
+
+<div class="card">
+<img src="images/kondition.png" alt="Kondition">
+<h3>4. Kondition är motorn</h3>
+<p>God kondition gör att du orkar längre och återhämtar dig snabbare.</p>
+</div>
+
+<div class="card">
+<img src="images/underkropp.png" alt="Underkropp">
+<h3>5. Fokus underkropp</h3>
+<p>Starka ben och höfter är grunden för marsch, löpning och arbete.</p>
+</div>
+
+<div class="card">
+<img src="images/axlar.png" alt="Axlar">
+<h3>6. Axlar för att lyfta</h3>
+<p>Utveckla styrka för packning, utrustning och vardagens krav.</p>
+</div>
+
+<div class="card">
+<img src="images/rorlighet.png" alt="Rörlighet">
+<h3>7. Rörlighet är A och O</h3>
+<p>God rörlighet bidrar till bättre teknik och minskad skaderisk.</p>
+</div>
+
+</div>
+
+</section>
+
+<a class="banner"
+href="https://nordicwellness.se/klubbar/"
+target="_blank"
+rel="noopener noreferrer">
+
+<h2>
+HITTA DIN TRÄNINGSANLÄGGNING →
+</h2>
+
+<p>
+Över hela Sverige • Förbered dig där du bor
+</p>
+
+</a>
+
+<footer>
+TIRO • Förberedelse inför värnplikt i samarbete med Nordic Wellness
+</footer>
+
+</body>
+</html>
